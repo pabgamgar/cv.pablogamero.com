@@ -358,6 +358,10 @@ const languages: BilingualLanguage[] = [
     en: { language: "French", level: "B2 (DELF)" },
     es: { language: "Francés", level: "B2 (DELF)" },
   },
+  {
+    en: { language: "German", level: "A1 (Goethe)" },
+    es: { language: "Alemán", level: "A1 (Goethe)" },
+  },
 ];
 
 // ── Education ───────────────────────────────────────────────────
